@@ -1,0 +1,8 @@
+# Ignore large raw/derived CSV files (>50MB) per GitHub best practices
+Dataset/Cleaned/DataCo_Cleaned.csv
+Dataset/StarSchema/FactOrders.csv
+*.pbix
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
